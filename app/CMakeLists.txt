@@ -7,4 +7,5 @@ target_sources(app PRIVATE
 src/main.c
 src/sim_sensor.c
 src/moving_avg.c
+src/alarm.c
 )
